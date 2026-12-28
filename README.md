@@ -1,2 +1,4 @@
 # DivingPro210
-data = readcsv("divin-info.csv")
+
+site:
+https://sites.google.com/sabanciuniv.edu/underwater-stress-air-consumpt/full-page-embed
